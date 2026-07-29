@@ -1,0 +1,11 @@
+sku,name,quantity,reorder_threshold,supplier
+SKU-3311,Steel Bolts (M6),42,20,Acme Fasteners
+SKU-4456,Cardboard Boxes (L),9,15,PackRight Co
+SKU-1002,Packing Tape (48mm),5,10,PackRight Co
+SKU-7788,Nitrile Gloves (Box/100),120,50,SafeHands Supply
+SKU-2290,Pallet Wrap Roll,3,10,PackRight Co
+SKU-5544,"Zip Ties (8in, 100pk)",60,25,Acme Fasteners
+SKU-6671,Warehouse Labels (Roll),0,20,PrintFast Ltd
+SKU-8899,Forklift Battery Fluid,14,5,PowerCell Inc
+SKU-3345,Shipping Envelopes (A4),22,30,PrintFast Ltd
+SKU-9012,Hex Nuts (M6),200,50,Acme Fasteners
